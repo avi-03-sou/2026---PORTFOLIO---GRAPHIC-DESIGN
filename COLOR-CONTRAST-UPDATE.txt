@@ -1,0 +1,12 @@
+PORTFOLIO UPDATE — COLOR CONTRAST
+
+- Updated the design tokens in src/styles.css for stronger text/background contrast.
+- Dark blue and coral surfaces now use their matching light foreground colors.
+- Kept the existing page content, sections, avatar interaction, language switch, filters,
+  gallery/lightbox, contact actions, typography, and responsive layout.
+- Restored image assets into public/images/ to match the /images/... paths already used
+  by src/routes/index.tsx. This includes avatar.jpg, both brandboards, and project/gallery art.
+
+Dependencies are not included in this ZIP. In the project folder, run:
+  npm install
+  npm run dev
